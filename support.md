@@ -43,9 +43,9 @@ Settings > **Bring in from Reminders**: tick the lists to bring in. Bringing in 
 
 ## Widgets and the purchase
 
-Scratchist is free; its Home Screen and Lock Screen widgets come with one purchase, bought once, with no subscription. Settings > **widgets** shows every widget at its size with your own day, before you buy, and has **Unlock widgets**. A widget added before the purchase says so and opens the same offer.
+Scratchist is free; its Home Screen and Lock Screen widgets come with one purchase, bought once, with no subscription. Settings > **See the widgets** shows every widget at its size with your own day, before you buy. Under it, **Unlock widgets** shows the price and opens the offer. A widget added before the purchase shows a small lock and "Widgets come with one purchase. Tap to see."; a tap opens the same offer. Once bought, Settings reads **Widgets are unlocked**.
 
-Already bought it, on a new iPhone or after deleting the app? Settings > **widgets** > **Unlock widgets** > **Restore Purchase**, signed in with the same Apple Account. Refunds are Apple's: [reportaproblem.apple.com](https://reportaproblem.apple.com).
+Already bought it, on a new iPhone, an iPad or after deleting the app? Settings > **Unlock widgets** > **Restore Purchase**, signed in with the same Apple Account. Refunds are Apple's: [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 To add a widget: touch and hold the Home Screen, tap **Edit** > **Add Widget**, and choose Scratchist. To show one list, edit the widget and choose the list.
 
