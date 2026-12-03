@@ -21,7 +21,7 @@ A list of your medications that you fill in yourself, with a reminder at each ti
 
 ## Everything else it does
 
-Lists of your own and one timeline of everything by date. Repeats and reminders. Timers on the Lock Screen and in the Dynamic Island. Milestones that count down and habits that count the days since, with no streaks. A wall of past days with four plain numbers. Widgets you can tick tasks off from. Your reminders from Apple's Reminders app, brought in when you ask. Two panes on an opened iPhone Duo.
+Lists of your own and one timeline of everything by date. Repeats and reminders. Timers on the Lock Screen and in the Dynamic Island. Milestones that count down and habits that count the days since, with no streaks. A wall of past days with four plain numbers. Widgets you can tick tasks off from. Your reminders from Apple's Reminders app, brought in when you ask. Two panes on an iPhone Duo opened in landscape.
 
 ## Free, with widgets as one purchase
 
